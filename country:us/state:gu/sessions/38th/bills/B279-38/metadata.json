@@ -62,5 +62,8 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/territory:gu"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2026-12-12T22:41:29.462906Z",
+    "text_extraction_from_logs_update": ""
+  }
 }
