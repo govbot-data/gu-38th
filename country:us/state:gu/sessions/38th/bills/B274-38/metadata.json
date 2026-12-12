@@ -88,10 +88,7 @@
   },
   "_processing": {
     "logs_latest_update": "2026-07-21T18:54:03Z",
-    "text_extraction_unavailable": {
-      "reason": "no_text_layer",
-      "checked_at": "2026-08-08T08:39:15.233101Z"
-    },
-    "text_extraction_latest_update": "2026-12-12T07:01:48.350559Z"
+    "text_extraction_latest_update": "2026-12-12T08:03:18.226421Z",
+    "text_extraction_from_logs_update": "2026-07-21T18:54:03Z"
   }
 }
